@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,manufacturing_cost
+P001,Grease Gun,Lubrication,850,500
+P002,Pipe Wrench,Hand Tools,450,250
+P003,LED Work Light,Workshop Equipment,1200,650
+P004,Oil Pump,Lubrication,950,600
+P005,Bench Vice,Precision Tools,2200,1500
+P006,Caliper,Precision Tools,780,400
+P007,Screwdriver Set,Hand Tools,350,150
+P008,Torque Wrench,Hand Tools,1800,1200
+P009,Hydraulic Jack,Workshop Equipment,3500,2500
+P010,Measuring Tape,Precision Tools,120,60
