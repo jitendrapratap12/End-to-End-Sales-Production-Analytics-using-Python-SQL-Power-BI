@@ -1,100 +1,98 @@
 # 📊 End-to-End Sales, Profitability & Production Analytics
 
-## 📌 Project Overview
-This project focuses on analyzing sales and production data to generate actionable business insights. The objective is to evaluate product performance, profitability, and the impact of manufacturing defects on overall business outcomes.
-
-The project follows a complete data analytics pipeline including data cleaning, transformation, analysis, and visualization using Python, SQL, and Power BI.
-
----
-
-## 🎯 Objectives
-- Analyze sales performance across products and regions
-- Identify top-performing and loss-making products
-- Evaluate profitability using profit and profit margin
-- Assess the impact of production defects on revenue
-- Generate insights to support business decision-making
-
----
-
-## 🛠️ Tools & Technologies
-- Python (Pandas, NumPy, Matplotlib, Seaborn)
-- SQL Server
-- Power BI
-- Excel / CSV (Data Source)
+## 🚀 Project Overview
+This project focuses on analyzing sales, product, and production data to generate business insights. The objective is to understand product performance, profitability, and the impact of manufacturing defects on overall business outcomes.
 
 ---
 
 ## 📂 Dataset Description
-The dataset is a combination of:
-- Sales Data
-- Product Master Data
-- Production Data
 
-### Key Features:
-- Sales: sales_id, sales_qty, sales_price, total_amount, sale_date, region
-- Product: product_name, category, manufacturing_cost
-- Production: production_qty, defects, cycle_time
+The project uses **four raw datasets**:
+
+- **Customer Orders Dataset**
+  - Order details and regions
+
+- **Sales Dataset**
+  - Sales transactions including quantity, price, and revenue
+
+- **Product Dataset**
+  - Product details, category, and pricing
+
+- **Production Dataset**
+  - Manufacturing data including production quantity, defects, and cycle time
+
+After cleaning and transformation, a **final unified dataset (Groz Clean Data)** was created for analysis.
 
 ---
 
-## 🔄 Data Processing Steps
-- Data cleaning (handling missing values, duplicates)
-- Data transformation and merging multiple datasets
+## 🛠️ Tools & Technologies
+
+- Python (Pandas, NumPy)
+- SQL Server (T-SQL)
+- Power BI
+- Matplotlib & Seaborn
+
+---
+
+## 🔄 Data Processing (Python)
+
+- Data cleaning (missing values, duplicates)
+- Data type conversion (dates)
+- Merging multiple datasets into a single dataset
 - Feature engineering:
-  - Profit = Total Amount - Manufacturing Cost
+  - Profit
   - Profit Margin
   - Defect Rate
 - Outlier detection using IQR method
 
 ---
 
-## 📊 Key Analysis Performed
-- Top 10 products by revenue
-- Region-wise sales and profit analysis
-- Monthly revenue trends
-- Product-wise defect rate analysis
-- Profitability analysis by product and category
-- Identification of loss-making products
+## 🗄️ SQL Analysis
+
+- Data loaded using BULK INSERT
+- Performed business queries:
+  - Total Revenue & Profit
+  - Top Selling Products
+  - Region-wise Performance
+  - Monthly Sales Trends
+  - Defect Rate Analysis
+- Advanced SQL:
+  - CTEs
+  - Window Functions (RANK)
+  - Running Totals
 
 ---
 
-## 📈 Key Insights
-- A small number of products contribute to the majority of revenue
+## 📊 Power BI Dashboard
+
+Created an interactive dashboard including:
+
+- KPI Cards:
+  - Total Revenue
+  - Total Profit
+  - Avg Profit Margin
+
+- Visualizations:
+  - Top Products by Revenue
+  - Sales by Region
+  - Monthly Sales Trend
+  - Defect Rate by Product
+
+---
+
+## 🔍 Key Insights
+
+- Top products contribute significantly to total revenue
 - High defect rates negatively impact profitability
-- Certain regions outperform others in terms of revenue
-- Some products generate high revenue but low profit margins
-
----
-
-## 📊 Dashboard
-An interactive Power BI dashboard was created to visualize:
-- Revenue & Profit KPIs
-- Sales trends over time
-- Product and category performance
-- Region-wise analysis
-
----
-
-## 🧠 SQL Analysis
-- Aggregations (SUM, AVG)
-- Window Functions (RANK, Running Total)
-- CTEs for advanced calculations
-- Business-driven queries for insights
-
----
-
-## 🚀 Project Highlights
-- End-to-end data analytics workflow
-- Real-world business problem solving
-- Integration of Python, SQL, and Power BI
-- Focus on both sales and production analytics
+- Revenue varies across regions, highlighting growth opportunities
+- Production efficiency plays a key role in business performance
 
 ---
 
 ## 📌 Conclusion
-This project demonstrates how data analytics can be used to improve business performance by identifying key trends, inefficiencies, and opportunities for optimization.
+
+This project demonstrates how combining sales and production data can provide deeper insights into business performance, helping organizations optimize profitability and improve operational efficiency.
 
 ---
 
-## 👤 Author
-Jitendra Pratap Singh Rajput# End-to-End-Sales-Production-Analytics-using-Python-SQL-Power-BI
+## 📁 Project Structure
